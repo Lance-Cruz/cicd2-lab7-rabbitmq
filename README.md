@@ -49,5 +49,7 @@ A poison message is a message that keeps failing when its keep being processed. 
 
 ## Screenshots
 ### Fanout Queues
+<img width="1863" height="922" alt="Screenshot 2026-12-04 135506" src="https://github.com/user-attachments/assets/d9b39c01-7bba-449e-8b64-48f9ed6dc6be" />
 
 ### Topic Bindings
+<img width="1212" height="1457" alt="image" src="https://github.com/user-attachments/assets/d5972df2-3db7-44a0-b559-5a2a6b804f74" />
